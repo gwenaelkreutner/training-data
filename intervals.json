@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T09:54:53.763860",
+  "generated_at": "2026-11-28T17:59:43.810738",
   "version": "3.108",
   "script_hash": "41b49b1747e6",
   "scan_hours": 72,
@@ -1045,6 +1045,27 @@
           "zone": 1,
           "training_load": 58.3825,
           "decoupling": 3.360016
+        }
+      ]
+    },
+    {
+      "activity_id": "i215714032",
+      "date": "2026-11-28",
+      "type": "Ride",
+      "name": "Lyon Cyclisme sur route",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 585,
+          "avg_power": 95,
+          "max_power": 553,
+          "avg_hr": 145,
+          "max_hr": 172,
+          "avg_cadence": 40.089947,
+          "zone": 1,
+          "training_load": 4.6305633,
+          "decoupling": 10.362205
         }
       ]
     }
