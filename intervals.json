@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:57:37.029370",
+  "generated_at": "2026-12-16T15:54:05.609790",
   "version": "3.108",
   "script_hash": "41b49b1747e6",
   "scan_hours": 72,
@@ -620,6 +620,80 @@
           "zone": 1,
           "training_load": 79.9102,
           "decoupling": 0.49038586
+        }
+      ]
+    },
+    {
+      "activity_id": "i223534818",
+      "date": "2026-12-16",
+      "type": "Ride",
+      "name": "Lyon Cyclisme sur route",
+      "interval_summary": [
+        "1x 92s 267w",
+        "1x 4m4s 302w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 853,
+          "avg_power": 133,
+          "max_power": 593,
+          "avg_hr": 133,
+          "max_hr": 161,
+          "avg_cadence": 72.15,
+          "zone": 1,
+          "training_load": 7.5953546,
+          "decoupling": 19.466337
+        },
+        {
+          "type": "WORK",
+          "label": "92s@267w93rpm",
+          "duration_secs": 92,
+          "avg_power": 267,
+          "max_power": 345,
+          "avg_hr": 172,
+          "max_hr": 180,
+          "avg_cadence": 93.445656,
+          "zone": 4,
+          "training_load": 2.4617817,
+          "decoupling": -3.287968
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 889,
+          "avg_power": 185,
+          "max_power": 390,
+          "avg_hr": 161,
+          "max_hr": 180,
+          "avg_cadence": 83.74578,
+          "zone": 2,
+          "training_load": 13.822114,
+          "decoupling": -17.107613
+        },
+        {
+          "type": "WORK",
+          "label": "244s@302w93rpm",
+          "duration_secs": 244,
+          "avg_power": 302,
+          "max_power": 391,
+          "avg_hr": 192,
+          "max_hr": 198,
+          "avg_cadence": 92.61885,
+          "zone": 5,
+          "training_load": 8.592251,
+          "decoupling": 12.034348
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 2190,
+          "avg_power": 102,
+          "max_power": 716,
+          "avg_hr": 139,
+          "max_hr": 197,
+          "avg_cadence": 58.611904,
+          "zone": 1,
+          "training_load": 19.142004,
+          "decoupling": -11.174927
         }
       ]
     }
