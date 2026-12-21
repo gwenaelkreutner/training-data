@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-21T00:28:27.629322",
+    "last_updated": "2026-12-21T06:09:03.983944",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.108"
@@ -139,21 +139,21 @@
       "unavailable": 4
     },
     "phase_context": {
-      "phase": "Build",
+      "phase": "Base",
       "phase_week": 1,
-      "amber_threshold": 3,
-      "modifier_applied": "build_loosened"
+      "amber_threshold": 2,
+      "modifier_applied": "default"
     },
     "race_week_defers": false,
     "modification": null,
-    "reason": "P3 green light. 2 green, 0 amber (threshold 3), 0 red. Note: 4 signals unavailable \u2014 limited data.",
+    "reason": "P3 green light. 2 green, 0 amber (threshold 2), 0 red. Note: 4 signals unavailable \u2014 limited data.",
     "alarm_refs": []
   },
   "history": {
     "available": true,
-    "last_generated": "2026-10-18",
-    "age_days": 64,
-    "total_months": 17,
+    "last_generated": "2026-12-21",
+    "age_days": 0,
+    "total_months": 19,
     "history_confidence": "high"
   },
   "summary": {
@@ -556,15 +556,16 @@
       "note": "No planned workouts in period"
     },
     "phase_detection": {
-      "phase": "Build",
+      "phase": "Base",
       "confidence": "medium",
       "reason_codes": [
+        "PHASE_TRANSITION_Build_TO_Base",
         "NO_PLANNED_WORKOUTS"
       ],
       "basis": {
         "stream_1": {
-          "ctl_slope": null,
-          "acwr_trend": null,
+          "ctl_slope": -0.35,
+          "acwr_trend": "stable",
           "hard_day_pattern": 1.7,
           "weeks_available": 4
         },
@@ -581,13 +582,14 @@
         "data_quality": "good",
         "stream_agreement": null
       },
-      "previous_phase": null,
+      "previous_phase": "Build",
       "phase_duration_weeks": 1,
       "dossier_declared": null,
       "dossier_agreement": null
     },
-    "phase_detected": "Build",
+    "phase_detected": "Base",
     "phase_triggers": [
+      "PHASE_TRANSITION_Build_TO_Base",
       "NO_PLANNED_WORKOUTS"
     ],
     "seasonal_context": "Off-season / Transition",
@@ -611,7 +613,7 @@
     "p_max": 1020,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-21T00:28:27.628376",
+    "calculation_timestamp": "2026-12-21T06:09:03.983186",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 0,
