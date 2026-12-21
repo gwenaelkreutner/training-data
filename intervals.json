@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T06:09:03.981384",
+  "generated_at": "2026-12-21T15:25:55.158399",
   "version": "3.108",
   "script_hash": "41b49b1747e6",
   "scan_hours": 72,
@@ -442,6 +442,106 @@
           "zone": 1,
           "training_load": 19.142004,
           "decoupling": -11.174927
+        }
+      ]
+    },
+    {
+      "activity_id": "i225810108",
+      "date": "2026-12-21",
+      "type": "Ride",
+      "name": "Cadeilhan Cyclisme sur route",
+      "interval_summary": [
+        "1x 14s 458w",
+        "1x 21s 487w",
+        "1x 32s 417w"
+      ],
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 2028,
+          "avg_power": 174,
+          "max_power": 449,
+          "avg_hr": 138,
+          "max_hr": 165,
+          "avg_cadence": 82.14793,
+          "zone": 2,
+          "training_load": 30.294815,
+          "decoupling": 6.045468
+        },
+        {
+          "type": "WORK",
+          "label": "14s@458w78rpm",
+          "duration_secs": 14,
+          "avg_power": 458,
+          "max_power": 607,
+          "avg_hr": 143,
+          "max_hr": 157,
+          "avg_cadence": 78.28571,
+          "zone": 7,
+          "training_load": 0.38601357,
+          "decoupling": -13.296777
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 260,
+          "avg_power": 169,
+          "max_power": 437,
+          "avg_hr": 142,
+          "max_hr": 164,
+          "avg_cadence": 75.996155,
+          "zone": 2,
+          "training_load": 4.8386908,
+          "decoupling": 0.79337907
+        },
+        {
+          "type": "WORK",
+          "label": "21s@487w83rpm",
+          "duration_secs": 21,
+          "avg_power": 487,
+          "max_power": 614,
+          "avg_hr": 151,
+          "max_hr": 170,
+          "avg_cadence": 83.04762,
+          "zone": 7,
+          "training_load": 0.8556276,
+          "decoupling": 26.738703
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 225,
+          "avg_power": 174,
+          "max_power": 447,
+          "avg_hr": 145,
+          "max_hr": 174,
+          "avg_cadence": 83.08,
+          "zone": 2,
+          "training_load": 5.1042523,
+          "decoupling": -75.76116
+        },
+        {
+          "type": "WORK",
+          "label": "32s@417w100rpm",
+          "duration_secs": 32,
+          "avg_power": 417,
+          "max_power": 497,
+          "avg_hr": 175,
+          "max_hr": 180,
+          "avg_cadence": 99.71875,
+          "zone": 7,
+          "training_load": 1.6333607,
+          "decoupling": 7.1755404
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 339,
+          "avg_power": 139,
+          "max_power": 384,
+          "avg_hr": 136,
+          "max_hr": 180,
+          "avg_cadence": 75.0531,
+          "zone": 1,
+          "training_load": 4.8615317,
+          "decoupling": -8.05348
         }
       ]
     }
